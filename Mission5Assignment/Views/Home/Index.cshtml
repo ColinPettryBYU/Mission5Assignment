@@ -1,8 +1,54 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<h1>Welcome, Guardian!</h1>
+<p class="lead">Your guide to the world of Destiny 2</p>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <img src="~/images/destiny2-hero.jpg" alt="Destiny 2 Guardians" class="img-fluid rounded shadow mb-3"/>
+    </div>
+    <div class="col-md-6">
+        <h2>What is Destiny 2?</h2>
+        <p>
+            Destiny 2 is an online multiplayer first-person shooter developed by Bungie. Set in a
+            mythic science fiction world, the game takes you on an epic journey across the solar
+            system. As a Guardian, you wield the power of the Light to protect humanity's last
+            safe city from alien threats and the encroaching Darkness.
+        </p>
+        <p>
+            Whether you enjoy teaming up with friends to take on challenging raids, competing
+            against other players in the Crucible, or exploring the rich lore and story campaigns,
+            Destiny 2 has something for everyone. The game features three unique classes — Titan,
+            Hunter, and Warlock — each with their own distinct abilities and playstyles.
+        </p>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <h2>Why I Love It</h2>
+        <p>
+            What keeps me coming back to Destiny 2 is the combination of satisfying gunplay,
+            deep customization, and the thrill of completing endgame content with a fireteam.
+            There is nothing quite like coordinating with five other players to clear a raid
+            encounter for the first time. The feeling of earning exotic weapons and perfecting
+            your build is incredibly rewarding.
+        </p>
+        <p>
+            The community around Destiny 2 is also a big part of why I enjoy the game so much.
+            From teaching new players the ropes to theory-crafting the best builds, there is
+            always something to discuss and share. If you are looking for a game that blends
+            great shooting mechanics with RPG depth, Destiny 2 is worth checking out.
+        </p>
+    </div>
+    <div class="col-md-6">
+        <img src="~/images/destiny2-gameplay.jpg" alt="Destiny 2 Gameplay" class="img-fluid rounded shadow mb-3"/>
+    </div>
+</div>
+
+<div class="text-center mt-5">
+    <p>Want to learn more about Destiny 2? I offer tutoring sessions to help you get started!</p>
+    <a asp-controller="Home" asp-action="Calculator" class="btn btn-primary btn-lg">Check Tutoring Rates</a>
 </div>
